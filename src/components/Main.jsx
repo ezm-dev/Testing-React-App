@@ -37,7 +37,7 @@ export default function Main() {
                 <label>Top Text
                     <input
                         type="text"
-                        placeholder="One does not simply"
+                        placeholder="One does not simply!"
                         name="topText"
                         onChange={handleChange}
                         value={meme.topText}
@@ -47,7 +47,7 @@ export default function Main() {
                 <label>Bottom Text
                     <input
                         type="text"
-                        placeholder="Walk into Mordor"
+                        placeholder="Walk into Mordor!"
                         name="bottomText"
                         onChange={handleChange}
                         value={meme.bottomText}
