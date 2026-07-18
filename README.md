@@ -1,6 +1,6 @@
 # Testing React App
 
-Testing React Project:
+Testing React Application:
 -----------------------
-Follow the steps in "tooling.md" to setup testing Environment.
+-Instruction in "tooling.md" to setup testing Environment installing the required dependencies and configurations.
 
