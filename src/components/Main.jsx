@@ -2,7 +2,7 @@ import { useState, useEffect } from "react"
 
 export default function Main() {
     const [meme, setMeme] = useState({
-        topText: "One does not simply",
+        topText: "One does not simply!",
         bottomText: "Walk into Mordor",
         imageUrl: "https://i.imgflip.com/1bij.jpg"
     })
