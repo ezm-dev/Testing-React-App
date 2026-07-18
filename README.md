@@ -2,5 +2,5 @@
 
 Testing React Application:
 -----------------------
--Instruction in "tooling.md" to setup testing Environment installing the required dependencies and configurations.
+-Instructions in "tooling.md" are to setup testing Environment through installing the required dependencies and configurations.
 
